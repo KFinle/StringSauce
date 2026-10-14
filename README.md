@@ -8,7 +8,7 @@ It combines EQ, dynamics, saturation, spatial processing, and mode-dependent beh
 
 ## Features
 
-### 🎛 Macro-Driven Tone Engine
+### Macro-Driven Tone Engine
 A custom **ToneEngine** maps six high-level musical descriptors into dozens of low-level DSP parameters:
 
 - **Character**
