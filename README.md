@@ -96,7 +96,7 @@ Upcoming work includes:
 
 ## License
 
-This project is currently closed-source and not licensed for redistribution.  
+This project is not licensed for redistribution.  
 Source code here is for portfolio and demonstration purposes only.
 
 ---
